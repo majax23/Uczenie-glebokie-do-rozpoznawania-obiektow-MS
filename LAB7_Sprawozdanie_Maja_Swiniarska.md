@@ -106,6 +106,7 @@ Czas: CUDA T4, batch = 1, sam forward, mediana.
 ### 3.3 Pozycja klasy referencyjnej w rankingu 1000 klas
 
 
+<img width="1023" height="904" alt="image" src="https://github.com/user-attachments/assets/d9310a11-bfe8-4eae-a290-93ad53176717" />
 
 
 - 13 z 17 zdjęć: top-1 trafiony przez **wszystkie** 6 modeli.
@@ -129,11 +130,11 @@ Czas [ms/obraz], CUDA T4, sam forward:
 <img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/535dfe5a-0c0e-48e0-ba9d-e36326a27952" />
 
 
-Pomiar batchy: 10 powtórzeń, 3 rozgrzewki; wartości b=1 różnią się o kilka procent od pomiaru głównego (40 powtórzeń), np. ResNet-50: 6,71 vs 5,78 ms.
+Pomiar paczek: 10 rozgrzewek, 40 powtórzeń (te same parametry co pomiar główny). Wartości dla b=1 różnią się od pomiaru głównego o 2–16% (np. ResNet-50: 6,71 vs 5,78 ms), to rozrzut między seriami na tym samym sprzęcie.
 
 ### 3.5 CPU vs GPU (zakres dodatkowy)
 
-Czas [ms/obraz], sam forward, 3 powtórzenia, 1 rozgrzewka:
+Czas [ms/obraz], sam forward, 3 rozgrzewki, 10 powtórzeń:
 
 | Model | CPU b=1 | GPU b=1 | Przysp. b=1 | CPU b=16 | GPU b=16 | Przysp. b=16 |
 |---|---|---|---|---|---|---|
@@ -204,7 +205,7 @@ Poprawna klasa nigdy nie wypadła poza top-7; top-5 = 100% dla 5 modeli, AlexNet
 - Czas nie jest proporcjonalny do liczby parametrów: AlexNet (61,1 mln) = 1,60 ms, MobileNetV3-small (2,5 mln) = 4,95 ms przy b=1 na GPU. Przy małej paczce dominuje narzut uruchamiania wielu małych kerneli.
 - Wzrost paczki b=1 → b=32 skraca czas na obraz: MobileNetV3-small 24× (5,28 → 0,22 ms), EfficientNet-B0 7,0× (7,73 → 1,10 ms), AlexNet 4,9×, ResNet-18 3,0×, ResNet-50 2,4×, VGG-16 1,9×. Przy b=32 najszybszy jest MobileNetV3-small (0,22 ms), przy b=1 AlexNet (1,63 ms).
 - Przyspieszenie GPU względem CPU: od 1,8× (MobileNetV3-small, b=1) do 42,2× (VGG-16, b=1); przy b=16 od 14,7× do 84,4×.
-- Ograniczenia: pomiar bez preprocessingu; zakres dodatkowy (paczki, CPU vs GPU) wykonany z 10 i 3 powtórzeniami, więc mniej dokładny niż pomiar główny.
+- Ograniczenia: pomiar bez preprocessingu; rozrzut między seriami dla b=1 sięga 16% (ResNet-50: 6,71 vs 5,78 ms), więc różnice poniżej ok. 15% między modelami nie są wiarygodne; pomiar CPU pochodzi z procesora Colaba, nie z urządzenia docelowego.
 
 ## 5. Wnioski
 
