@@ -1,9 +1,12 @@
 # Sprawozdanie laboratoryjne
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów
-**Zajęcia nr / temat:** 7 — Gotowe architektury CNN: przegląd i porównanie
-**Autor / grupa:** [uzupełnij]
-**Data:** 28.11.2026
+
+**Zajęcia nr / temat:** 7. Gotowe architektury CNN: przegląd i porównanie
+
+**Autor / grupa:** Maja Świniarska GL.04
+
+**Data:** 25.11.2026
 
 ## 1. Cel ćwiczenia
 
@@ -11,7 +14,9 @@ Benchmark 6 gotowych architektur z `torchvision.models` (wagi ImageNet-1K) na 17
 
 ## 2. Metoda i implementacja
 
-**Środowisko:** Google Colab, Python 3.13, PyTorch 2.14.1+cu130, torchvision 0.29.1, GPU Tesla T4. Kod: `lab_07_obiekty_gotowe.ipynb` (wyniki zapisane w `tabela_zbiorcza.csv`, `pozycje_w_rankingu.csv`, `predykcje_top1.csv`, `softmax_klasy_ref.csv`, `zbior_zdjec.csv`, `warunki_pomiaru.txt`).
+**Środowisko:** Google Colab, Python 3.13, PyTorch 2.14.1+cu130, torchvision 0.29.1, GPU Tesla T4. 
+
+**[Notatnik z kodem](https://github.com/majax23/Uczenie-glebokie-do-rozpoznawania-obiektow-MS/blob/main/LAB7_Zadanie_Maja_Swiniarska.ipynb)**
 
 **Modele i wagi.** Preprocessing z `weights.transforms()` osobno dla każdego modelu (crop 224; resize 256, dla ResNet-50 V2: 232; EfficientNet-B0: interpolacja bicubic). Liczba parametrów z `weights.meta["num_params"]`.
 
@@ -24,7 +29,7 @@ Benchmark 6 gotowych architektur z `torchvision.models` (wagi ImageNet-1K) na 17
 | MobileNetV3-small | IMAGENET1K_V1 | 2,5 | 67,7 |
 | EfficientNet-B0 | IMAGENET1K_V1 | 5,3 | 77,7 |
 
-**Zbiór.** 17 zdjęć, 17 różnych klas, wszystkie z Wikimedia Commons (poza ImageNet). Klasa referencyjna przypisana przed uruchomieniem modeli. Zdjęcia wczytane z `exif_transpose`, PNG z przezroczystością składany na białym tle, następnie `.convert("RGB")`. Jedno zdjęcie = **5,9 p.p.**
+**Zbiór.** 17 zdjęć, 17 różnych klas, wszystkie z Wikimedia Commons (poza ImageNet). Klasa referencyjna przypisana przed uruchomieniem modeli. Zdjęcia wczytane z `exif_transpose`, PNG z przezroczystością składany na białym tle, następnie `.convert("RGB")`. Jedno zdjęcie = 5,9 p.p.
 
 | # | Plik | Klasa referencyjna | Źródło |
 |---|---|---|---|
@@ -46,7 +51,9 @@ Benchmark 6 gotowych architektur z `torchvision.models` (wagi ImageNet-1K) na 17
 | 16 | 16_laptop.jpg | laptop | [Laptop_der_Marke_exone_go_2024020…](https://commons.wikimedia.org/wiki/File:Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png) |
 | 17 | 17_kubek.jpg | coffee mug | [Wikipedia_mug.jpg](https://commons.wikimedia.org/wiki/File:Wikipedia_mug.jpg) |
 
-![Zbiór zdjęć](fig/01_zbior.png)
+
+<img width="1589" height="1365" alt="image" src="https://github.com/user-attachments/assets/6c329ef0-0d21-4dcc-9d9c-bec08ee43eaa" />
+
 
 **Metryki.** Ranking po softmaksie obejmuje wszystkie 1000 klas. Pozycja klasy referencyjnej = liczba klas z wyższym wynikiem + 1; top-k = odsetek zdjęć z pozycją ≤ k.
 
@@ -84,17 +91,22 @@ Czas: CUDA T4, batch = 1, sam forward, mediana.
 
 ### 3.2 Front Pareto (top-1 vs parametry, oś log)
 
-![Pareto parametry](fig/02_pareto_parametry.png)
+<img width="885" height="540" alt="image" src="https://github.com/user-attachments/assets/60e6d87e-6acc-4072-9e0f-9c1a6e954cfa" />
+
+
 
 - **Front: MobileNetV3-small (2,5 mln; 76,5%) i EfficientNet-B0 (5,3 mln; 88,2%).**
 - VGG-16 ma ten sam top-1 co EfficientNet-B0 przy 26× większej liczbie parametrów, więc jest zdominowany.
 - Pomocniczo, front top-1 vs czas: **AlexNet (1,60 ms; 82,4%) i EfficientNet-B0 (8,02 ms; 88,2%)**.
 
-![Pareto czas](fig/03_pareto_czas.png)
+<img width="889" height="540" alt="image" src="https://github.com/user-attachments/assets/3b7293b3-dd79-4ea2-8002-92d5d6caf29a" />
+
+
 
 ### 3.3 Pozycja klasy referencyjnej w rankingu 1000 klas
 
-![Ranking](fig/04_ranking_klasy_ref.png)
+
+
 
 - 13 z 17 zdjęć: top-1 trafiony przez **wszystkie** 6 modeli.
 - #3 ladybug: 5/6 (myli się MobileNetV3-small).
@@ -114,7 +126,8 @@ Czas [ms/obraz], CUDA T4, sam forward:
 | MobileNetV3-small | 5,28 | 2,85 | 1,64 | 0,70 | 0,32 | 0,22 |
 | EfficientNet-B0 | 7,73 | 3,98 | 2,60 | 1,17 | 1,16 | 1,10 |
 
-![Batch](fig/09_batch.png)
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/535dfe5a-0c0e-48e0-ba9d-e36326a27952" />
+
 
 Pomiar batchy: 10 powtórzeń, 3 rozgrzewki; wartości b=1 różnią się o kilka procent od pomiaru głównego (40 powtórzeń), np. ResNet-50: 6,71 vs 5,78 ms.
 
@@ -131,7 +144,8 @@ Czas [ms/obraz], sam forward, 3 powtórzenia, 1 rozgrzewka:
 | MobileNetV3-small | 9,17 | 5,05 | 1,8× | 5,35 | 0,36 | 14,7× |
 | EfficientNet-B0 | 37,72 | 7,85 | 4,8× | 48,21 | 1,18 | 40,8× |
 
-![CPU vs GPU](fig/10_cpu_gpu.png)
+<img width="889" height="440" alt="image" src="https://github.com/user-attachments/assets/3c138f8e-ff1c-44ea-a6c2-79a16f397ab6" />
+
 
 ## 4. Analiza i interpretacja
 
@@ -155,11 +169,23 @@ Poprawna klasa nigdy nie wypadła poza top-7; top-5 = 100% dla 5 modeli, AlexNet
 
 **#14 tabby (0/6).** „tiger cat” i „tabby” to sąsiednie klasy kotów pręgowanych o umownej granicy. 5 modeli stawia klasę referencyjną na pozycji 2–4; „tiger cat” prowadzi z wynikiem 20,6–52,8%. AlexNet (pozycja 7) odpowiada lynx (29,8%), coyote (15,4%), red fox (14,4%): wpływ śnieżnego tła i silnego kontrastu ogona. Błąd wynika z podobieństwa klas, nie z nierozpoznania obiektu.
 
+<img width="1282" height="390" alt="image" src="https://github.com/user-attachments/assets/48f016de-b716-4d56-b9c5-0394722f61b4" />
+
+
 **#16 laptop (0/6).** ImageNet ma dwie klasy opisujące ten sam obiekt: „laptop” i „notebook”. Wszystkie modele wybierają „notebook” (AlexNet 75,3%, VGG-16 84,7%, ResNet-18 71,8%, MobileNetV3-small 71,5%, EfficientNet-B0 52,3%, ResNet-50 26,1%), a „laptop” zajmuje pozycję 2–3. Wyjątek to ResNet-50 (pozycja 5; klasa „laptop” 2,4%): na 2. miejscu „space bar” (17,8%) i na 3. „modem” (6,5%). Zdjęcie to produkt na białym tle (wycięty PNG), a nie scena z kontekstem.
+
+<img width="1365" height="380" alt="image" src="https://github.com/user-attachments/assets/5c1dba4a-ef4a-4b82-935d-4dde3947b234" />
+
 
 **#13 Siberian husky (2/6).** Eskimo dog, malamute i husky są wizualnie bardzo podobne. Trafiają VGG-16 (51,5% vs 39,8% Eskimo dog) i EfficientNet-B0 (50,9% vs 36,1%). ResNet-18 (45,1% vs 41,4%) i ResNet-50 (35,5% vs 29,5%) przegrywają o 3,7 i 6,0 p.p. AlexNet daje Eskimo dog (30,9%), Leonberg (29,4%), husky na 3. miejscu (19,6%). MobileNetV3-small wskazuje collie (25,0%), a husky jest dopiero na 3. miejscu (15,3%).
 
+<img width="1341" height="386" alt="image" src="https://github.com/user-attachments/assets/f9a469fe-0fd4-40a9-b2e6-9d8a141726d8" />
+
+
 **#3 ladybug (5/6).** Tylko MobileNetV3-small wybiera „leaf beetle” (69,2% vs 30,6% dla ladybug). Owad zajmuje małą część kadru, a tło to duży liść; klasy są pokrewne. Pozostałe modele dają ladybug 29,2–84,3%.
+
+<img width="1346" height="390" alt="image" src="https://github.com/user-attachments/assets/e76ea836-cc2a-42c4-8355-3f7a3e0c260b" />
+
 
 **Wnioski z błędów:** 3 z 4 zdjęć z błędem to pary klas niemal synonimicznych (tabby/tiger cat, laptop/notebook, husky/Eskimo dog). Najgorszy top-3 mają AlexNet, ResNet-18 i ResNet-50 (94,1%); najgorszy top-1 — MobileNetV3-small (76,5%), jako jedyny pomylił się na wyraźnym, typowym obiekcie (#3).
 
