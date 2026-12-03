@@ -1,9 +1,12 @@
-# Sprawozdanie — Laboratorium 8
+# Sprawozdanie - Laboratorium 8
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów
-**Zajęcia nr / temat:** 8 — ResNet: blok rezydualny i głębokie sieci
-**Autor / grupa:** …
-**Data:** 03.12.2026
+
+**Zajęcia nr / temat:** 8 - ResNet: blok rezydualny i głębokie sieci
+
+**Autor / grupa:** Maja Świniarska GL.04
+
+**Data:** 02.12.2026
 
 ## 1. Cel ćwiczenia
 
@@ -11,8 +14,8 @@ Zbadanie wpływu głębokości i połączeń rezydualnych na trening i trafnoś�
 
 ## 2. Metoda i implementacja
 
+- **[Notatnik z kodem](https://github.com/majax23/Uczenie-glebokie-do-rozpoznawania-obiektow-MS/blob/main/LAB8_Zadanie_Maja_Swiniarska.ipynb)**
 - **Narzędzia:** PyTorch 2.14.1 (CUDA), torchvision, matplotlib, Google Colab (GPU).
-- **Notatnik:** `LAB8_OBIEKTY.ipynb`
 - **BasicBlock:** Conv3×3 → BN → ReLU → Conv3×3 → BN → (+ skrót) → ReLU. Skrót: identity przy zgodnych kształtach, projekcja 1×1 + BN przy zmianie liczby kanałów lub stride. Flaga `residual=False` usuwa skrót (plain).
 - **ResNetSmall:** stem Conv3×3 (16 kanałów) → 3 etapy (16 / 32 / 64 kanały, stride 2 w pierwszym bloku etapów 2 i 3) → GAP → Linear(64 → 10).
 - **Test kształtów bloku:**
@@ -47,8 +50,11 @@ Zbadanie wpływu głębokości i połączeń rezydualnych na trening i trafnoś�
 | 7 | 0.1824 | 0.1695 | 0.2112 | 0.1672 |
 | 8 | **0.1680** | **0.1559** | **0.2010** | **0.1522** |
 
-![Strata treningowa](strata_treningowa.png)
-![Accuracy walidacyjna](val_accuracy.png)
+<img width="889" height="490" alt="image" src="https://github.com/user-attachments/assets/7ad37f79-9f4f-4780-93ac-cfcbe6d82eb2" />
+
+
+<img width="890" height="490" alt="image" src="https://github.com/user-attachments/assets/a865c8b0-ff0b-4890-905f-cabc529fc321" />
+
 
 ### 3.2. FashionMNIST — trafność testowa
 
@@ -83,7 +89,8 @@ Różnica między wariantem residual a plain wynosi 2 752 parametry. Pochodzą o
 
 Plain (8,8,8) w 1. epoce: strata 0.9989 i val acc 68.65%. Residual (8,8,8) w 1. epoce: strata 0.4908 i val acc 85.17%.
 
-![Strata — trzy głębokości](strata_3_glebokosci.png)
+<img width="889" height="490" alt="image" src="https://github.com/user-attachments/assets/67b1da14-127f-40c5-ab2c-a13c11c34ef7" />
+
 
 ### 3.5. Zakres dodatkowy — normy gradientów (świeża inicjalizacja, średnia z 20 batchy)
 
@@ -96,7 +103,8 @@ Plain (8,8,8) w 1. epoce: strata 0.9989 i val acc 68.65%. Residual (8,8,8) w 1. 
 | plain (8,8,8) | **91.823** | **237.645** | 0.706 |
 | residual (8,8,8) | 2.489 | 5.743 | 0.732 |
 
-![Normy gradientów](normy_gradientow.png)
+<img width="790" height="440" alt="image" src="https://github.com/user-attachments/assets/08765232-c789-4d3e-b1ca-220e2580b6f1" />
+
 
 ### 3.6. Zakres dodatkowy — CIFAR-10
 
@@ -110,7 +118,8 @@ Plain (8,8,8) w 1. epoce: strata 0.9989 i val acc 68.65%. Residual (8,8,8) w 1. 
 
 Różnica w trafności testowej (residual − plain): **−0.16 p.p.** dla (2,2,2) i **+6.39 p.p.** dla (4,4,4).
 
-![CIFAR-10 — krzywe](cifar10_krzywe.png)
+<img width="1389" height="490" alt="image" src="https://github.com/user-attachments/assets/a05832fa-8223-4199-bed4-ba4933dc8f0d" />
+
 
 ## 4. Analiza i interpretacja
 
