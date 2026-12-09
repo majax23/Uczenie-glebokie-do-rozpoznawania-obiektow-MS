@@ -1,0 +1,5 @@
+model,etykieta,klatki,udział [%]
+ResNet-50,computer keyboard,104,99.0
+ResNet-50,space bar,1,1.0
+MobileNetV3-Large,computer keyboard,100,95.2
+MobileNetV3-Large,space bar,5,4.8

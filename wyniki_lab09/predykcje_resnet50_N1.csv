@@ -1,0 +1,586 @@
+klatka,czas_s,top1,p_top1,top2,p_top2,top3,p_top3,nowa_predykcja
+0,0.0,computer keyboard,0.2622,space bar,0.1671,typewriter keyboard,0.0422,True
+1,0.0333,computer keyboard,0.2611,space bar,0.1702,typewriter keyboard,0.0424,True
+2,0.0667,computer keyboard,0.2528,space bar,0.1701,typewriter keyboard,0.0412,True
+3,0.1,computer keyboard,0.2546,space bar,0.1661,typewriter keyboard,0.043,True
+4,0.1333,computer keyboard,0.2705,space bar,0.1573,typewriter keyboard,0.043,True
+5,0.1667,computer keyboard,0.2719,space bar,0.1635,typewriter keyboard,0.0418,True
+6,0.2,computer keyboard,0.2657,space bar,0.1598,typewriter keyboard,0.0411,True
+7,0.2333,computer keyboard,0.272,space bar,0.1577,typewriter keyboard,0.0414,True
+8,0.2667,computer keyboard,0.2662,space bar,0.1489,typewriter keyboard,0.0421,True
+9,0.3,computer keyboard,0.2705,space bar,0.1461,typewriter keyboard,0.0424,True
+10,0.3333,computer keyboard,0.2676,space bar,0.1437,typewriter keyboard,0.0433,True
+11,0.3667,computer keyboard,0.2665,space bar,0.1473,typewriter keyboard,0.0425,True
+12,0.4,computer keyboard,0.2606,space bar,0.146,typewriter keyboard,0.0429,True
+13,0.4333,computer keyboard,0.2691,space bar,0.1512,typewriter keyboard,0.0435,True
+14,0.4667,computer keyboard,0.2729,space bar,0.1507,typewriter keyboard,0.0454,True
+15,0.5,computer keyboard,0.2624,space bar,0.1533,typewriter keyboard,0.0453,True
+16,0.5333,computer keyboard,0.27,space bar,0.1461,typewriter keyboard,0.0416,True
+17,0.5667,computer keyboard,0.2734,space bar,0.1409,typewriter keyboard,0.0456,True
+18,0.6,computer keyboard,0.2713,space bar,0.149,typewriter keyboard,0.0442,True
+19,0.6333,computer keyboard,0.2606,space bar,0.1533,typewriter keyboard,0.0452,True
+20,0.6667,computer keyboard,0.2761,space bar,0.1409,typewriter keyboard,0.0454,True
+21,0.7,computer keyboard,0.2709,space bar,0.1505,typewriter keyboard,0.0441,True
+22,0.7333,computer keyboard,0.2772,space bar,0.156,typewriter keyboard,0.0442,True
+23,0.7667,computer keyboard,0.2776,space bar,0.1622,typewriter keyboard,0.044,True
+24,0.8,computer keyboard,0.2809,space bar,0.155,typewriter keyboard,0.045,True
+25,0.8333,computer keyboard,0.2745,space bar,0.1565,typewriter keyboard,0.044,True
+26,0.8667,computer keyboard,0.2756,space bar,0.1514,typewriter keyboard,0.0438,True
+27,0.9,computer keyboard,0.2697,space bar,0.1529,typewriter keyboard,0.0446,True
+28,0.9333,computer keyboard,0.2663,space bar,0.1525,typewriter keyboard,0.0449,True
+29,0.9667,computer keyboard,0.2643,space bar,0.1602,typewriter keyboard,0.0457,True
+30,1.0,computer keyboard,0.2715,space bar,0.1549,typewriter keyboard,0.0464,True
+31,1.0333,computer keyboard,0.2745,space bar,0.1571,typewriter keyboard,0.0436,True
+32,1.0667,computer keyboard,0.2721,space bar,0.1518,typewriter keyboard,0.0411,True
+33,1.1,computer keyboard,0.2686,space bar,0.1558,typewriter keyboard,0.0406,True
+34,1.1333,computer keyboard,0.2756,space bar,0.1569,typewriter keyboard,0.0429,True
+35,1.1667,computer keyboard,0.2721,space bar,0.1596,typewriter keyboard,0.0434,True
+36,1.2,computer keyboard,0.2669,space bar,0.1518,typewriter keyboard,0.0436,True
+37,1.2333,computer keyboard,0.2731,space bar,0.1499,typewriter keyboard,0.043,True
+38,1.2667,computer keyboard,0.264,space bar,0.1503,typewriter keyboard,0.0431,True
+39,1.3,computer keyboard,0.2545,space bar,0.1612,typewriter keyboard,0.0463,True
+40,1.3333,computer keyboard,0.2664,space bar,0.1513,typewriter keyboard,0.046,True
+41,1.3667,computer keyboard,0.2616,space bar,0.1533,typewriter keyboard,0.0481,True
+42,1.4,computer keyboard,0.2664,space bar,0.1491,typewriter keyboard,0.0488,True
+43,1.4333,computer keyboard,0.2634,space bar,0.1529,typewriter keyboard,0.0477,True
+44,1.4667,computer keyboard,0.2721,space bar,0.149,typewriter keyboard,0.0472,True
+45,1.5,computer keyboard,0.2639,space bar,0.1489,typewriter keyboard,0.0456,True
+46,1.5333,computer keyboard,0.2643,space bar,0.148,typewriter keyboard,0.0437,True
+47,1.5667,computer keyboard,0.2593,space bar,0.1479,typewriter keyboard,0.0429,True
+48,1.6,computer keyboard,0.2615,space bar,0.1468,typewriter keyboard,0.0418,True
+49,1.6333,computer keyboard,0.2588,space bar,0.15,typewriter keyboard,0.0421,True
+50,1.6667,computer keyboard,0.2532,space bar,0.143,typewriter keyboard,0.0429,True
+51,1.7,computer keyboard,0.2573,space bar,0.1398,typewriter keyboard,0.0444,True
+52,1.7333,computer keyboard,0.2628,space bar,0.1339,typewriter keyboard,0.0433,True
+53,1.7667,computer keyboard,0.259,space bar,0.1429,typewriter keyboard,0.0441,True
+54,1.8,computer keyboard,0.2594,space bar,0.1393,typewriter keyboard,0.0451,True
+55,1.8333,computer keyboard,0.2574,space bar,0.1344,typewriter keyboard,0.0451,True
+56,1.8667,computer keyboard,0.2564,space bar,0.1335,typewriter keyboard,0.0443,True
+57,1.9,computer keyboard,0.2543,space bar,0.1387,typewriter keyboard,0.0451,True
+58,1.9333,computer keyboard,0.2608,space bar,0.1396,typewriter keyboard,0.0436,True
+59,1.9667,computer keyboard,0.2533,space bar,0.1461,typewriter keyboard,0.0443,True
+60,2.0,computer keyboard,0.2443,space bar,0.1356,typewriter keyboard,0.044,True
+61,2.0333,computer keyboard,0.245,space bar,0.1414,typewriter keyboard,0.0446,True
+62,2.0667,computer keyboard,0.2423,space bar,0.1413,typewriter keyboard,0.0455,True
+63,2.1,computer keyboard,0.2408,space bar,0.1426,typewriter keyboard,0.0439,True
+64,2.1333,computer keyboard,0.2536,space bar,0.1384,typewriter keyboard,0.0428,True
+65,2.1667,computer keyboard,0.2565,space bar,0.1452,typewriter keyboard,0.0419,True
+66,2.2,computer keyboard,0.2588,space bar,0.1465,typewriter keyboard,0.0418,True
+67,2.2333,computer keyboard,0.2636,space bar,0.1448,typewriter keyboard,0.0431,True
+68,2.2667,computer keyboard,0.2653,space bar,0.1403,typewriter keyboard,0.0426,True
+69,2.3,computer keyboard,0.2643,space bar,0.1399,typewriter keyboard,0.0445,True
+70,2.3333,computer keyboard,0.2633,space bar,0.1347,typewriter keyboard,0.0457,True
+71,2.3667,computer keyboard,0.2602,space bar,0.1335,typewriter keyboard,0.0469,True
+72,2.4,computer keyboard,0.2615,space bar,0.1325,typewriter keyboard,0.0464,True
+73,2.4333,computer keyboard,0.2637,space bar,0.1302,typewriter keyboard,0.0461,True
+74,2.4667,computer keyboard,0.2629,space bar,0.1327,typewriter keyboard,0.0442,True
+75,2.5,computer keyboard,0.2724,space bar,0.1331,typewriter keyboard,0.0424,True
+76,2.5333,computer keyboard,0.2938,space bar,0.1383,typewriter keyboard,0.0432,True
+77,2.5667,computer keyboard,0.2949,space bar,0.1405,typewriter keyboard,0.0465,True
+78,2.6,computer keyboard,0.2894,space bar,0.14,typewriter keyboard,0.0483,True
+79,2.6333,computer keyboard,0.2888,space bar,0.1386,typewriter keyboard,0.0511,True
+80,2.6667,computer keyboard,0.2844,space bar,0.1352,typewriter keyboard,0.0517,True
+81,2.7,computer keyboard,0.2721,space bar,0.1444,typewriter keyboard,0.0507,True
+82,2.7333,computer keyboard,0.2786,space bar,0.1357,typewriter keyboard,0.0469,True
+83,2.7667,computer keyboard,0.2783,space bar,0.1325,typewriter keyboard,0.0457,True
+84,2.8,computer keyboard,0.2839,space bar,0.1381,typewriter keyboard,0.047,True
+85,2.8333,computer keyboard,0.2822,space bar,0.1451,typewriter keyboard,0.0495,True
+86,2.8667,computer keyboard,0.2692,space bar,0.1472,typewriter keyboard,0.0477,True
+87,2.9,computer keyboard,0.2682,space bar,0.1492,typewriter keyboard,0.0479,True
+88,2.9333,computer keyboard,0.2605,space bar,0.1489,typewriter keyboard,0.0476,True
+89,2.9667,computer keyboard,0.2645,space bar,0.1508,typewriter keyboard,0.0479,True
+90,3.0,computer keyboard,0.2762,space bar,0.1498,typewriter keyboard,0.0469,True
+91,3.0333,computer keyboard,0.2767,space bar,0.1461,typewriter keyboard,0.0466,True
+92,3.0667,computer keyboard,0.2812,space bar,0.1423,typewriter keyboard,0.0471,True
+93,3.1,computer keyboard,0.2757,space bar,0.1401,typewriter keyboard,0.0479,True
+94,3.1333,computer keyboard,0.2729,space bar,0.1354,typewriter keyboard,0.0452,True
+95,3.1667,computer keyboard,0.271,space bar,0.1376,typewriter keyboard,0.046,True
+96,3.2,computer keyboard,0.2851,space bar,0.1352,typewriter keyboard,0.0464,True
+97,3.2333,computer keyboard,0.2825,space bar,0.1399,typewriter keyboard,0.0496,True
+98,3.2667,computer keyboard,0.2911,space bar,0.1365,typewriter keyboard,0.0522,True
+99,3.3,computer keyboard,0.2926,space bar,0.1364,typewriter keyboard,0.0533,True
+100,3.3333,computer keyboard,0.2868,space bar,0.1394,typewriter keyboard,0.0484,True
+101,3.3667,computer keyboard,0.2802,space bar,0.1348,typewriter keyboard,0.0473,True
+102,3.4,computer keyboard,0.289,space bar,0.1271,typewriter keyboard,0.0444,True
+103,3.4333,computer keyboard,0.288,space bar,0.1275,typewriter keyboard,0.0438,True
+104,3.4667,computer keyboard,0.2856,space bar,0.1293,typewriter keyboard,0.0445,True
+105,3.5,computer keyboard,0.2809,space bar,0.1369,typewriter keyboard,0.0454,True
+106,3.5333,computer keyboard,0.2788,space bar,0.1378,typewriter keyboard,0.0461,True
+107,3.5667,computer keyboard,0.2831,space bar,0.1314,typewriter keyboard,0.0469,True
+108,3.6,computer keyboard,0.2829,space bar,0.1324,typewriter keyboard,0.0459,True
+109,3.6333,computer keyboard,0.2778,space bar,0.1367,typewriter keyboard,0.0456,True
+110,3.6667,computer keyboard,0.2759,space bar,0.1334,typewriter keyboard,0.0452,True
+111,3.7,computer keyboard,0.2746,space bar,0.143,typewriter keyboard,0.0442,True
+112,3.7333,computer keyboard,0.2647,space bar,0.1437,typewriter keyboard,0.0466,True
+113,3.7667,computer keyboard,0.2725,space bar,0.1484,typewriter keyboard,0.0474,True
+114,3.8,computer keyboard,0.2784,space bar,0.1436,typewriter keyboard,0.0452,True
+115,3.8333,computer keyboard,0.2724,space bar,0.1441,typewriter keyboard,0.0431,True
+116,3.8667,computer keyboard,0.2754,space bar,0.1427,typewriter keyboard,0.0427,True
+117,3.9,computer keyboard,0.2702,space bar,0.1489,typewriter keyboard,0.0436,True
+118,3.9333,computer keyboard,0.2708,space bar,0.134,typewriter keyboard,0.0436,True
+119,3.9667,computer keyboard,0.2672,space bar,0.1471,typewriter keyboard,0.0436,True
+120,4.0,computer keyboard,0.2109,space bar,0.1448,typewriter keyboard,0.0426,True
+121,4.0333,computer keyboard,0.1923,space bar,0.1867,typewriter keyboard,0.0441,True
+122,4.0667,computer keyboard,0.1867,space bar,0.179,typewriter keyboard,0.0473,True
+123,4.1,space bar,0.215,computer keyboard,0.1826,typewriter keyboard,0.0477,True
+124,4.1333,space bar,0.2215,computer keyboard,0.1995,typewriter keyboard,0.0437,True
+125,4.1667,space bar,0.2258,computer keyboard,0.199,typewriter keyboard,0.0484,True
+126,4.2,space bar,0.2224,computer keyboard,0.2015,typewriter keyboard,0.0534,True
+127,4.2333,computer keyboard,0.2102,space bar,0.1998,typewriter keyboard,0.062,True
+128,4.2667,space bar,0.2253,computer keyboard,0.1716,typewriter keyboard,0.0561,True
+129,4.3,space bar,0.2187,computer keyboard,0.1601,typewriter keyboard,0.0603,True
+130,4.3333,space bar,0.2433,computer keyboard,0.157,typewriter keyboard,0.0481,True
+131,4.3667,space bar,0.2248,computer keyboard,0.1479,typewriter keyboard,0.0475,True
+132,4.4,space bar,0.1894,computer keyboard,0.1775,typewriter keyboard,0.051,True
+133,4.4333,space bar,0.2065,computer keyboard,0.1594,typewriter keyboard,0.0487,True
+134,4.4667,space bar,0.1976,computer keyboard,0.1328,hand-held computer,0.0436,True
+135,4.5,space bar,0.1797,computer keyboard,0.1468,typewriter keyboard,0.0417,True
+136,4.5333,space bar,0.2266,computer keyboard,0.1454,typewriter keyboard,0.0461,True
+137,4.5667,space bar,0.1729,computer keyboard,0.1071,hand-held computer,0.0775,True
+138,4.6,space bar,0.1672,hand-held computer,0.116,computer keyboard,0.0997,True
+139,4.6333,space bar,0.1302,hand-held computer,0.0893,computer keyboard,0.0865,True
+140,4.6667,space bar,0.1228,hand-held computer,0.0719,computer keyboard,0.0698,True
+141,4.7,space bar,0.0901,hand-held computer,0.0618,computer keyboard,0.0536,True
+142,4.7333,space bar,0.1045,computer keyboard,0.0525,hand-held computer,0.0522,True
+143,4.7667,space bar,0.0719,hand-held computer,0.0667,computer keyboard,0.0475,True
+144,4.8,space bar,0.0696,computer keyboard,0.0442,hand-held computer,0.0351,True
+145,4.8333,space bar,0.0732,computer keyboard,0.0318,hand-held computer,0.0308,True
+146,4.8667,space bar,0.0846,computer keyboard,0.0382,hand-held computer,0.033,True
+147,4.9,space bar,0.0579,ballpoint,0.0292,computer keyboard,0.0253,True
+148,4.9333,space bar,0.0559,computer keyboard,0.0262,ballpoint,0.0251,True
+149,4.9667,space bar,0.0373,ballpoint,0.0296,computer keyboard,0.026,True
+150,5.0,ballpoint,0.0314,space bar,0.0246,computer keyboard,0.0165,True
+151,5.0333,ballpoint,0.0448,space bar,0.0247,hand-held computer,0.0202,True
+152,5.0667,ballpoint,0.0577,hand-held computer,0.0277,space bar,0.017,True
+153,5.1,ballpoint,0.0448,cellular telephone,0.018,hand-held computer,0.017,True
+154,5.1333,ballpoint,0.0565,hand-held computer,0.019,fountain pen,0.015,True
+155,5.1667,ballpoint,0.0682,fountain pen,0.0164,cellular telephone,0.009,True
+156,5.2,ballpoint,0.0871,fountain pen,0.0212,pencil box,0.0143,True
+157,5.2333,ballpoint,0.1619,fountain pen,0.0276,rubber eraser,0.0161,True
+158,5.2667,ballpoint,0.1441,fountain pen,0.0371,notebook,0.0154,True
+159,5.3,ballpoint,0.1703,fountain pen,0.0609,rubber eraser,0.0151,True
+160,5.3333,ballpoint,0.2204,fountain pen,0.0842,rubber eraser,0.0163,True
+161,5.3667,ballpoint,0.2377,fountain pen,0.0641,rubber eraser,0.0193,True
+162,5.4,ballpoint,0.207,fountain pen,0.054,rubber eraser,0.0216,True
+163,5.4333,ballpoint,0.2851,fountain pen,0.055,rubber eraser,0.0245,True
+164,5.4667,ballpoint,0.2555,fountain pen,0.0572,rubber eraser,0.0202,True
+165,5.5,ballpoint,0.2244,fountain pen,0.0398,rubber eraser,0.0288,True
+166,5.5333,ballpoint,0.2627,fountain pen,0.0619,rubber eraser,0.0251,True
+167,5.5667,ballpoint,0.2413,fountain pen,0.0726,rubber eraser,0.0305,True
+168,5.6,ballpoint,0.2933,fountain pen,0.0648,rubber eraser,0.0236,True
+169,5.6333,ballpoint,0.3099,fountain pen,0.057,screwdriver,0.0233,True
+170,5.6667,ballpoint,0.3311,fountain pen,0.0836,rubber eraser,0.0246,True
+171,5.7,ballpoint,0.322,fountain pen,0.0551,screwdriver,0.0215,True
+172,5.7333,ballpoint,0.3051,fountain pen,0.0551,screwdriver,0.0311,True
+173,5.7667,ballpoint,0.3017,fountain pen,0.0786,hammer,0.0405,True
+174,5.8,ballpoint,0.2754,fountain pen,0.0826,screwdriver,0.0285,True
+175,5.8333,ballpoint,0.3063,fountain pen,0.0704,screwdriver,0.0296,True
+176,5.8667,ballpoint,0.2956,fountain pen,0.0653,can opener,0.0353,True
+177,5.9,ballpoint,0.2687,fountain pen,0.0861,can opener,0.0269,True
+178,5.9333,ballpoint,0.2943,fountain pen,0.0743,hammer,0.0288,True
+179,5.9667,ballpoint,0.2475,fountain pen,0.0763,hammer,0.0332,True
+180,6.0,ballpoint,0.2927,fountain pen,0.0677,hammer,0.0402,True
+181,6.0333,ballpoint,0.2864,fountain pen,0.0718,hammer,0.0405,True
+182,6.0667,ballpoint,0.3047,fountain pen,0.0633,hammer,0.0422,True
+183,6.1,ballpoint,0.2836,fountain pen,0.0876,hammer,0.0504,True
+184,6.1333,ballpoint,0.3271,fountain pen,0.0871,hammer,0.041,True
+185,6.1667,ballpoint,0.354,fountain pen,0.0803,hammer,0.0225,True
+186,6.2,ballpoint,0.4084,fountain pen,0.071,hammer,0.0278,True
+187,6.2333,ballpoint,0.3516,fountain pen,0.0702,hammer,0.0585,True
+188,6.2667,ballpoint,0.3923,hammer,0.071,fountain pen,0.0649,True
+189,6.3,ballpoint,0.4233,fountain pen,0.0828,hammer,0.0374,True
+190,6.3333,ballpoint,0.4298,fountain pen,0.0933,hammer,0.0419,True
+191,6.3667,ballpoint,0.4267,fountain pen,0.0861,hammer,0.039,True
+192,6.4,ballpoint,0.3589,fountain pen,0.1167,hammer,0.0514,True
+193,6.4333,ballpoint,0.3703,fountain pen,0.1236,hammer,0.0536,True
+194,6.4667,ballpoint,0.3712,fountain pen,0.1158,hammer,0.0511,True
+195,6.5,ballpoint,0.3568,fountain pen,0.1294,hammer,0.0451,True
+196,6.5333,ballpoint,0.3653,fountain pen,0.0989,hammer,0.0486,True
+197,6.5667,ballpoint,0.4033,fountain pen,0.0984,hammer,0.0344,True
+198,6.6,ballpoint,0.3902,fountain pen,0.0978,hammer,0.0452,True
+199,6.6333,ballpoint,0.4008,fountain pen,0.1147,hammer,0.0449,True
+200,6.6667,ballpoint,0.3561,fountain pen,0.0943,hammer,0.0478,True
+201,6.7,ballpoint,0.3992,fountain pen,0.0793,hammer,0.0397,True
+202,6.7333,ballpoint,0.333,fountain pen,0.1096,hammer,0.0268,True
+203,6.7667,ballpoint,0.3123,fountain pen,0.0976,hammer,0.0217,True
+204,6.8,ballpoint,0.2783,fountain pen,0.1025,revolver,0.0186,True
+205,6.8333,ballpoint,0.3129,fountain pen,0.1195,revolver,0.0115,True
+206,6.8667,ballpoint,0.2564,fountain pen,0.0946,revolver,0.0149,True
+207,6.9,ballpoint,0.2733,fountain pen,0.1118,revolver,0.0143,True
+208,6.9333,ballpoint,0.2155,fountain pen,0.1021,hammer,0.021,True
+209,6.9667,ballpoint,0.1946,fountain pen,0.0997,revolver,0.026,True
+210,7.0,ballpoint,0.1596,fountain pen,0.0835,revolver,0.0289,True
+211,7.0333,ballpoint,0.1772,fountain pen,0.0812,revolver,0.0289,True
+212,7.0667,ballpoint,0.1764,fountain pen,0.097,tripod,0.0314,True
+213,7.1,ballpoint,0.1392,fountain pen,0.105,revolver,0.0486,True
+214,7.1333,ballpoint,0.1602,fountain pen,0.1023,tripod,0.0431,True
+215,7.1667,ballpoint,0.1538,fountain pen,0.099,tripod,0.0455,True
+216,7.2,ballpoint,0.1448,fountain pen,0.1003,tripod,0.039,True
+217,7.2333,ballpoint,0.1473,fountain pen,0.0985,tripod,0.0368,True
+218,7.2667,ballpoint,0.1654,fountain pen,0.0874,tripod,0.029,True
+219,7.3,ballpoint,0.1447,fountain pen,0.0914,tripod,0.0326,True
+220,7.3333,ballpoint,0.1446,fountain pen,0.0973,revolver,0.0413,True
+221,7.3667,ballpoint,0.137,fountain pen,0.0941,revolver,0.0408,True
+222,7.4,ballpoint,0.1426,fountain pen,0.0931,revolver,0.0382,True
+223,7.4333,ballpoint,0.152,fountain pen,0.0911,tripod,0.032,True
+224,7.4667,ballpoint,0.1562,fountain pen,0.088,tripod,0.0279,True
+225,7.5,ballpoint,0.1629,fountain pen,0.0948,hammer,0.0247,True
+226,7.5333,ballpoint,0.1483,fountain pen,0.096,revolver,0.0233,True
+227,7.5667,ballpoint,0.1536,fountain pen,0.102,revolver,0.0221,True
+228,7.6,ballpoint,0.167,fountain pen,0.1026,revolver,0.0243,True
+229,7.6333,ballpoint,0.166,fountain pen,0.1022,tripod,0.0224,True
+230,7.6667,ballpoint,0.1867,fountain pen,0.0993,tripod,0.0238,True
+231,7.7,ballpoint,0.1706,fountain pen,0.0965,revolver,0.0236,True
+232,7.7333,ballpoint,0.1716,fountain pen,0.095,revolver,0.024,True
+233,7.7667,ballpoint,0.1548,fountain pen,0.1047,revolver,0.0263,True
+234,7.8,ballpoint,0.1616,fountain pen,0.1002,revolver,0.0286,True
+235,7.8333,ballpoint,0.1402,fountain pen,0.0914,revolver,0.049,True
+236,7.8667,ballpoint,0.1481,fountain pen,0.0779,revolver,0.0521,True
+237,7.9,ballpoint,0.1561,fountain pen,0.0838,revolver,0.0412,True
+238,7.9333,ballpoint,0.1607,fountain pen,0.0784,revolver,0.0408,True
+239,7.9667,ballpoint,0.1472,fountain pen,0.0851,revolver,0.051,True
+240,8.0,ballpoint,0.1482,fountain pen,0.0913,revolver,0.0539,True
+241,8.0333,ballpoint,0.1507,fountain pen,0.1018,revolver,0.0423,True
+242,8.0667,ballpoint,0.1685,fountain pen,0.0979,revolver,0.029,True
+243,8.1,ballpoint,0.1778,fountain pen,0.101,hammer,0.0268,True
+244,8.1333,ballpoint,0.1924,fountain pen,0.0906,hammer,0.0334,True
+245,8.1667,ballpoint,0.1723,fountain pen,0.0974,hammer,0.0258,True
+246,8.2,ballpoint,0.1885,fountain pen,0.0943,hammer,0.0271,True
+247,8.2333,ballpoint,0.1723,fountain pen,0.0945,hammer,0.0299,True
+248,8.2667,ballpoint,0.1443,fountain pen,0.0876,revolver,0.0602,True
+249,8.3,ballpoint,0.1529,fountain pen,0.0866,revolver,0.0308,True
+250,8.3333,ballpoint,0.1278,fountain pen,0.0941,tripod,0.0287,True
+251,8.3667,ballpoint,0.1318,fountain pen,0.1023,tripod,0.0278,True
+252,8.4,ballpoint,0.1293,fountain pen,0.0998,revolver,0.0301,True
+253,8.4333,ballpoint,0.1306,fountain pen,0.1007,revolver,0.0281,True
+254,8.4667,ballpoint,0.1304,fountain pen,0.0897,revolver,0.0355,True
+255,8.5,ballpoint,0.1406,fountain pen,0.0899,revolver,0.0296,True
+256,8.5333,ballpoint,0.1332,fountain pen,0.091,revolver,0.0414,True
+257,8.5667,ballpoint,0.1322,fountain pen,0.0933,revolver,0.0337,True
+258,8.6,ballpoint,0.1182,fountain pen,0.0829,revolver,0.0293,True
+259,8.6333,ballpoint,0.1263,fountain pen,0.0939,revolver,0.0279,True
+260,8.6667,ballpoint,0.1283,fountain pen,0.0839,tripod,0.0281,True
+261,8.7,ballpoint,0.1205,fountain pen,0.0954,revolver,0.0426,True
+262,8.7333,ballpoint,0.1309,fountain pen,0.0997,revolver,0.0397,True
+263,8.7667,ballpoint,0.1317,fountain pen,0.0988,revolver,0.0438,True
+264,8.8,ballpoint,0.1397,fountain pen,0.1038,revolver,0.0396,True
+265,8.8333,ballpoint,0.1543,fountain pen,0.1033,tripod,0.0285,True
+266,8.8667,ballpoint,0.1576,fountain pen,0.097,revolver,0.0279,True
+267,8.9,ballpoint,0.1643,fountain pen,0.0972,revolver,0.0312,True
+268,8.9333,ballpoint,0.154,fountain pen,0.0922,revolver,0.0304,True
+269,8.9667,ballpoint,0.1635,fountain pen,0.0907,revolver,0.0303,True
+270,9.0,can opener,0.1721,ballpoint,0.0463,vacuum,0.0443,True
+271,9.0333,can opener,0.1982,ballpoint,0.0644,hand blower,0.0359,True
+272,9.0667,can opener,0.1595,vacuum,0.0446,hand blower,0.041,True
+273,9.1,hand blower,0.1255,can opener,0.1162,ballpoint,0.0278,True
+274,9.1333,hand blower,0.1533,can opener,0.0676,ballpoint,0.0584,True
+275,9.1667,hand blower,0.1262,ballpoint,0.0711,can opener,0.0704,True
+276,9.2,hand blower,0.0959,fountain pen,0.0642,can opener,0.0526,True
+277,9.2333,fountain pen,0.0793,hand blower,0.0777,revolver,0.0484,True
+278,9.2667,hand blower,0.0561,hammer,0.0548,fountain pen,0.0398,True
+279,9.3,tripod,0.0577,fountain pen,0.056,screwdriver,0.0396,True
+280,9.3333,nail,0.0503,screw,0.0326,switch,0.016,True
+281,9.3667,komondor,0.0338,nail,0.0172,swab,0.0146,True
+282,9.4,nail,0.0239,thimble,0.0103,tick,0.0102,True
+283,9.4333,nail,0.0319,switch,0.0123,matchstick,0.011,True
+284,9.4667,nail,0.0271,switch,0.0171,lens cap,0.0165,True
+285,9.5,nail,0.0297,lens cap,0.0114,matchstick,0.0107,True
+286,9.5333,wardrobe,0.0188,nail,0.0153,switch,0.0148,True
+287,9.5667,nail,0.0291,lens cap,0.0189,hook,0.0134,True
+288,9.6,switch,0.0263,hook,0.026,wardrobe,0.025,True
+289,9.6333,switch,0.0497,hook,0.0388,nail,0.022,True
+290,9.6667,hook,0.0466,switch,0.0417,padlock,0.0276,True
+291,9.7,switch,0.0716,hook,0.0356,lens cap,0.0339,True
+292,9.7333,switch,0.1261,combination lock,0.0556,lens cap,0.0505,True
+293,9.7667,switch,0.1059,lens cap,0.0925,combination lock,0.0565,True
+294,9.8,switch,0.348,lens cap,0.0264,remote control,0.0145,True
+295,9.8333,switch,0.4154,lens cap,0.0245,combination lock,0.0143,True
+296,9.8667,switch,0.137,lens cap,0.1059,combination lock,0.0179,True
+297,9.9,lens cap,0.0375,iPod,0.0373,switch,0.0366,True
+298,9.9333,remote control,0.0395,lens cap,0.03,switch,0.0293,True
+299,9.9667,lens cap,0.0325,remote control,0.0263,screwdriver,0.0242,True
+300,10.0,nail,0.0565,switch,0.0319,padlock,0.0295,True
+301,10.0333,nail,0.0246,lens cap,0.0238,screw,0.0165,True
+302,10.0667,nail,0.0301,lens cap,0.0282,switch,0.0166,True
+303,10.1,lens cap,0.0405,hook,0.0171,nail,0.0155,True
+304,10.1333,lens cap,0.0322,nail,0.0262,hook,0.0248,True
+305,10.1667,lens cap,0.0267,nail,0.0167,hook,0.0153,True
+306,10.2,lens cap,0.0272,mouse,0.0174,nail,0.0157,True
+307,10.2333,mouse,0.0352,lens cap,0.027,remote control,0.0152,True
+308,10.2667,mouse,0.0504,lens cap,0.034,remote control,0.0216,True
+309,10.3,remote control,0.0321,switch,0.0289,lens cap,0.0274,True
+310,10.3333,switch,0.0473,lens cap,0.0285,remote control,0.027,True
+311,10.3667,lens cap,0.0345,combination lock,0.0282,pick,0.0256,True
+312,10.4,clog,0.0331,Loafer,0.0308,lens cap,0.024,True
+313,10.4333,clog,0.0595,lens cap,0.0245,Loafer,0.0239,True
+314,10.4667,mouse,0.0513,clog,0.0355,pencil sharpener,0.0212,True
+315,10.5,mouse,0.0501,clog,0.0378,Loafer,0.0219,True
+316,10.5333,clog,0.0612,car mirror,0.0341,mouse,0.0319,True
+317,10.5667,clog,0.0606,Loafer,0.0453,mouse,0.0383,True
+318,10.6,Loafer,0.0826,mouse,0.0764,clog,0.048,True
+319,10.6333,Loafer,0.1672,clog,0.1191,mouse,0.0567,True
+320,10.6667,Loafer,0.1336,mouse,0.0878,clog,0.0806,True
+321,10.7,Loafer,0.1086,mouse,0.0964,clog,0.042,True
+322,10.7333,mouse,0.1598,Loafer,0.0645,clog,0.0567,True
+323,10.7667,mouse,0.2254,Loafer,0.0499,clog,0.0267,True
+324,10.8,mouse,0.2046,Loafer,0.0155,clog,0.0148,True
+325,10.8333,mouse,0.1861,remote control,0.0092,clog,0.0081,True
+326,10.8667,mouse,0.2533,mousetrap,0.0073,clog,0.0069,True
+327,10.9,mouse,0.1986,vacuum,0.0123,remote control,0.0082,True
+328,10.9333,mouse,0.251,vacuum,0.0175,mousetrap,0.0078,True
+329,10.9667,mouse,0.2795,vacuum,0.0165,remote control,0.0117,True
+330,11.0,mouse,0.3142,remote control,0.0089,modem,0.0088,True
+331,11.0333,mouse,0.267,remote control,0.0119,modem,0.0108,True
+332,11.0667,mouse,0.2934,remote control,0.0099,joystick,0.0079,True
+333,11.1,mouse,0.3464,remote control,0.0104,joystick,0.0098,True
+334,11.1333,mouse,0.3788,remote control,0.0128,joystick,0.0101,True
+335,11.1667,mouse,0.3362,remote control,0.0142,modem,0.0111,True
+336,11.2,mouse,0.4321,remote control,0.0103,joystick,0.0079,True
+337,11.2333,mouse,0.3795,joystick,0.0115,remote control,0.0108,True
+338,11.2667,mouse,0.4553,joystick,0.011,remote control,0.0108,True
+339,11.3,mouse,0.4073,remote control,0.0117,joystick,0.0098,True
+340,11.3333,mouse,0.3025,remote control,0.0159,modem,0.0108,True
+341,11.3667,mouse,0.4371,joystick,0.0091,remote control,0.0083,True
+342,11.4,mouse,0.4001,remote control,0.0086,modem,0.0082,True
+343,11.4333,mouse,0.4293,modem,0.0102,remote control,0.01,True
+344,11.4667,mouse,0.3869,joystick,0.0111,remote control,0.0081,True
+345,11.5,mouse,0.3615,modem,0.0114,remote control,0.0102,True
+346,11.5333,mouse,0.4034,modem,0.0145,remote control,0.014,True
+347,11.5667,mouse,0.3842,modem,0.0181,remote control,0.0173,True
+348,11.6,mouse,0.4038,remote control,0.0149,modem,0.0136,True
+349,11.6333,mouse,0.3959,remote control,0.0165,modem,0.0159,True
+350,11.6667,mouse,0.426,joystick,0.0122,remote control,0.0111,True
+351,11.7,mouse,0.4164,remote control,0.0143,joystick,0.0134,True
+352,11.7333,mouse,0.3376,remote control,0.022,modem,0.0164,True
+353,11.7667,mouse,0.3883,remote control,0.0192,joystick,0.0119,True
+354,11.8,mouse,0.3896,remote control,0.0149,joystick,0.0118,True
+355,11.8333,mouse,0.3829,remote control,0.0138,joystick,0.0098,True
+356,11.8667,mouse,0.3918,remote control,0.0157,modem,0.0112,True
+357,11.9,mouse,0.4012,remote control,0.0136,modem,0.0094,True
+358,11.9333,mouse,0.4289,remote control,0.0152,joystick,0.0106,True
+359,11.9667,mouse,0.427,remote control,0.0142,joystick,0.0117,True
+360,12.0,mouse,0.4066,joystick,0.0147,remote control,0.0129,True
+361,12.0333,mouse,0.4239,remote control,0.0131,joystick,0.0118,True
+362,12.0667,mouse,0.46,joystick,0.012,remote control,0.01,True
+363,12.1,mouse,0.4472,joystick,0.0091,remote control,0.0072,True
+364,12.1333,mouse,0.4524,joystick,0.0101,remote control,0.0072,True
+365,12.1667,mouse,0.4333,joystick,0.0113,remote control,0.0084,True
+366,12.2,mouse,0.4224,joystick,0.0109,remote control,0.0098,True
+367,12.2333,mouse,0.44,joystick,0.0119,remote control,0.0099,True
+368,12.2667,mouse,0.3986,joystick,0.0119,remote control,0.0118,True
+369,12.3,mouse,0.4195,joystick,0.0118,remote control,0.0109,True
+370,12.3333,mouse,0.4221,joystick,0.0114,remote control,0.0099,True
+371,12.3667,mouse,0.4117,joystick,0.0106,remote control,0.0102,True
+372,12.4,mouse,0.4113,joystick,0.0095,remote control,0.0092,True
+373,12.4333,mouse,0.4085,remote control,0.0092,joystick,0.0084,True
+374,12.4667,mouse,0.4485,joystick,0.0082,remote control,0.0078,True
+375,12.5,mouse,0.4437,joystick,0.0075,remote control,0.0074,True
+376,12.5333,mouse,0.4316,remote control,0.0112,joystick,0.0081,True
+377,12.5667,mouse,0.432,remote control,0.0089,joystick,0.0084,True
+378,12.6,mouse,0.4236,remote control,0.0105,joystick,0.0081,True
+379,12.6333,mouse,0.459,remote control,0.0079,joystick,0.0071,True
+380,12.6667,mouse,0.4887,remote control,0.0093,joystick,0.0071,True
+381,12.7,mouse,0.4796,remote control,0.0085,joystick,0.0077,True
+382,12.7333,mouse,0.4736,mousetrap,0.0079,joystick,0.0076,True
+383,12.7667,mouse,0.4675,joystick,0.0097,remote control,0.0092,True
+384,12.8,mouse,0.4531,remote control,0.0111,joystick,0.0079,True
+385,12.8333,mouse,0.4456,remote control,0.0106,mousetrap,0.0077,True
+386,12.8667,mouse,0.4434,remote control,0.0093,mousetrap,0.0091,True
+387,12.9,mouse,0.4172,remote control,0.0089,mousetrap,0.0085,True
+388,12.9333,mouse,0.4068,mousetrap,0.0087,remote control,0.0079,True
+389,12.9667,mouse,0.3999,remote control,0.0086,mousetrap,0.0085,True
+390,13.0,mouse,0.405,remote control,0.0098,mousetrap,0.0089,True
+391,13.0333,mouse,0.4487,mousetrap,0.0105,joystick,0.0088,True
+392,13.0667,mouse,0.4689,remote control,0.012,joystick,0.0084,True
+393,13.1,mouse,0.4468,remote control,0.0112,joystick,0.0086,True
+394,13.1333,mouse,0.4468,remote control,0.0103,joystick,0.0083,True
+395,13.1667,mouse,0.4542,remote control,0.0092,mousetrap,0.0089,True
+396,13.2,mouse,0.4251,mousetrap,0.009,joystick,0.0082,True
+397,13.2333,mouse,0.4444,joystick,0.0093,mousetrap,0.0086,True
+398,13.2667,mouse,0.4344,joystick,0.0101,mousetrap,0.0087,True
+399,13.3,mouse,0.4226,mousetrap,0.009,joystick,0.0082,True
+400,13.3333,mouse,0.4723,mousetrap,0.0084,remote control,0.0084,True
+401,13.3667,mouse,0.466,joystick,0.0094,remote control,0.0093,True
+402,13.4,mouse,0.4579,joystick,0.0095,remote control,0.0092,True
+403,13.4333,mouse,0.4369,joystick,0.0091,remote control,0.0088,True
+404,13.4667,mouse,0.4456,remote control,0.0096,joystick,0.0081,True
+405,13.5,mouse,0.4533,remote control,0.0108,joystick,0.0082,True
+406,13.5333,mouse,0.4397,remote control,0.0089,joystick,0.0083,True
+407,13.5667,mouse,0.4426,remote control,0.0091,joystick,0.0089,True
+408,13.6,mouse,0.4323,remote control,0.0093,joystick,0.0093,True
+409,13.6333,mouse,0.4522,remote control,0.01,joystick,0.0087,True
+410,13.6667,mouse,0.4314,joystick,0.009,remote control,0.0088,True
+411,13.7,mouse,0.4254,joystick,0.0092,remote control,0.0087,True
+412,13.7333,mouse,0.4401,joystick,0.0089,mousetrap,0.0084,True
+413,13.7667,mouse,0.4338,joystick,0.0093,mousetrap,0.0082,True
+414,13.8,mouse,0.4373,joystick,0.0102,mousetrap,0.0087,True
+415,13.8333,mouse,0.4086,mousetrap,0.0095,joystick,0.0094,True
+416,13.8667,mouse,0.4168,joystick,0.0093,mousetrap,0.0091,True
+417,13.9,mouse,0.3972,mousetrap,0.0097,joystick,0.0079,True
+418,13.9333,mouse,0.4242,remote control,0.0086,mousetrap,0.0086,True
+419,13.9667,mouse,0.4181,mousetrap,0.0091,remote control,0.008,True
+420,14.0,mouse,0.4125,mousetrap,0.0091,remote control,0.0086,True
+421,14.0333,mouse,0.4258,mousetrap,0.0084,joystick,0.0078,True
+422,14.0667,mouse,0.4142,mousetrap,0.0084,remote control,0.0076,True
+423,14.1,mouse,0.4147,mousetrap,0.0083,joystick,0.0081,True
+424,14.1333,mouse,0.4041,joystick,0.009,remote control,0.0085,True
+425,14.1667,mouse,0.415,remote control,0.01,joystick,0.0096,True
+426,14.2,mouse,0.4174,remote control,0.0098,joystick,0.0096,True
+427,14.2333,mouse,0.4174,joystick,0.0084,mousetrap,0.008,True
+428,14.2667,mouse,0.4267,joystick,0.0097,mousetrap,0.0084,True
+429,14.3,mouse,0.4137,remote control,0.0083,mousetrap,0.0081,True
+430,14.3333,mouse,0.3979,joystick,0.0098,remote control,0.0088,True
+431,14.3667,mouse,0.4263,remote control,0.0096,joystick,0.0091,True
+432,14.4,mouse,0.4268,remote control,0.0097,joystick,0.0091,True
+433,14.4333,mouse,0.4165,remote control,0.011,joystick,0.0092,True
+434,14.4667,mouse,0.4264,remote control,0.0101,joystick,0.0089,True
+435,14.5,mouse,0.4189,remote control,0.009,mousetrap,0.0073,True
+436,14.5333,mouse,0.3561,remote control,0.0221,mousetrap,0.0085,True
+437,14.5667,mouse,0.3233,remote control,0.0212,cellular telephone,0.0081,True
+438,14.6,mouse,0.3414,remote control,0.018,cellular telephone,0.0095,True
+439,14.6333,mouse,0.3946,remote control,0.021,cellular telephone,0.0107,True
+440,14.6667,mouse,0.384,remote control,0.0253,cellular telephone,0.0154,True
+441,14.7,mouse,0.4246,mousetrap,0.0101,remote control,0.0097,True
+442,14.7333,mouse,0.3655,remote control,0.0137,cellular telephone,0.0134,True
+443,14.7667,mouse,0.3268,remote control,0.0113,can opener,0.0091,True
+444,14.8,mouse,0.2464,Loafer,0.0174,mousetrap,0.0099,True
+445,14.8333,mouse,0.2151,remote control,0.0134,Loafer,0.0105,True
+446,14.8667,mouse,0.2293,Loafer,0.0117,mousetrap,0.011,True
+447,14.9,mouse,0.1955,Loafer,0.0205,remote control,0.0197,True
+448,14.9333,mouse,0.1824,Loafer,0.0237,remote control,0.0233,True
+449,14.9667,mouse,0.1523,Loafer,0.0234,remote control,0.018,True
+450,15.0,mouse,0.1332,Loafer,0.0329,remote control,0.0285,True
+451,15.0333,mouse,0.147,Loafer,0.0251,remote control,0.0227,True
+452,15.0667,mouse,0.1595,Loafer,0.0163,can opener,0.0114,True
+453,15.1,mouse,0.2039,Loafer,0.0137,clog,0.0126,True
+454,15.1333,mouse,0.1877,Loafer,0.0219,clog,0.0166,True
+455,15.1667,mouse,0.2042,mousetrap,0.0126,Loafer,0.0123,True
+456,15.2,mouse,0.1921,clog,0.0164,Loafer,0.0121,True
+457,15.2333,mouse,0.2112,clog,0.0161,mousetrap,0.0116,True
+458,15.2667,mouse,0.2244,clog,0.0119,remote control,0.0116,True
+459,15.3,mouse,0.1898,remote control,0.0208,clog,0.0153,True
+460,15.3333,mouse,0.1863,remote control,0.0301,can opener,0.0166,True
+461,15.3667,mouse,0.2067,remote control,0.044,can opener,0.021,True
+462,15.4,mouse,0.203,remote control,0.0374,can opener,0.0196,True
+463,15.4333,mouse,0.2207,can opener,0.0299,remote control,0.0254,True
+464,15.4667,mouse,0.1964,remote control,0.049,cellular telephone,0.0327,True
+465,15.5,mouse,0.1794,cellular telephone,0.0457,remote control,0.0414,True
+466,15.5333,mouse,0.0964,cellular telephone,0.0867,remote control,0.0446,True
+467,15.5667,mouse,0.2072,space bar,0.0559,computer keyboard,0.0426,True
+468,15.6,mouse,0.2032,remote control,0.0373,cellular telephone,0.0356,True
+469,15.6333,mouse,0.1289,remote control,0.0454,switch,0.039,True
+470,15.6667,mouse,0.0973,tape player,0.0812,cassette player,0.0548,True
+471,15.7,mouse,0.1843,computer keyboard,0.1098,space bar,0.0624,True
+472,15.7333,mouse,0.2463,computer keyboard,0.1508,space bar,0.0424,True
+473,15.7667,mouse,0.2517,computer keyboard,0.1058,space bar,0.0531,True
+474,15.8,mouse,0.3663,computer keyboard,0.1377,space bar,0.0713,True
+475,15.8333,mouse,0.2015,computer keyboard,0.1484,space bar,0.0756,True
+476,15.8667,mouse,0.1109,computer keyboard,0.1083,cellular telephone,0.0771,True
+477,15.9,computer keyboard,0.1438,space bar,0.0737,mouse,0.0709,True
+478,15.9333,computer keyboard,0.1258,space bar,0.0767,cellular telephone,0.0657,True
+479,15.9667,computer keyboard,0.1365,space bar,0.1073,mouse,0.0422,True
+480,16.0,computer keyboard,0.1792,space bar,0.1317,typewriter keyboard,0.0405,True
+481,16.0333,computer keyboard,0.185,space bar,0.1188,typewriter keyboard,0.0362,True
+482,16.0667,computer keyboard,0.2636,space bar,0.1644,typewriter keyboard,0.0408,True
+483,16.1,space bar,0.2212,computer keyboard,0.2143,typewriter keyboard,0.0358,True
+484,16.1333,computer keyboard,0.2525,space bar,0.2104,typewriter keyboard,0.0417,True
+485,16.1667,computer keyboard,0.2817,space bar,0.2019,typewriter keyboard,0.0396,True
+486,16.2,computer keyboard,0.2698,space bar,0.1782,typewriter keyboard,0.0428,True
+487,16.2333,computer keyboard,0.2369,space bar,0.1773,typewriter keyboard,0.0482,True
+488,16.2667,computer keyboard,0.2603,space bar,0.1645,typewriter keyboard,0.0559,True
+489,16.3,computer keyboard,0.2525,space bar,0.2042,typewriter keyboard,0.0492,True
+490,16.3333,computer keyboard,0.2649,space bar,0.1847,typewriter keyboard,0.0499,True
+491,16.3667,computer keyboard,0.2761,space bar,0.1649,typewriter keyboard,0.0511,True
+492,16.4,computer keyboard,0.2715,space bar,0.1666,typewriter keyboard,0.0502,True
+493,16.4333,computer keyboard,0.2512,space bar,0.1564,typewriter keyboard,0.0515,True
+494,16.4667,computer keyboard,0.2305,space bar,0.1838,typewriter keyboard,0.0514,True
+495,16.5,computer keyboard,0.2215,space bar,0.1898,typewriter keyboard,0.0508,True
+496,16.5333,computer keyboard,0.2108,space bar,0.1947,typewriter keyboard,0.0508,True
+497,16.5667,computer keyboard,0.2599,space bar,0.1707,typewriter keyboard,0.0649,True
+498,16.6,computer keyboard,0.2399,space bar,0.1421,typewriter keyboard,0.0508,True
+499,16.6333,computer keyboard,0.2257,space bar,0.1438,typewriter keyboard,0.0608,True
+500,16.6667,computer keyboard,0.2398,space bar,0.1644,typewriter keyboard,0.0535,True
+501,16.7,computer keyboard,0.2429,space bar,0.1695,typewriter keyboard,0.0509,True
+502,16.7333,computer keyboard,0.2678,space bar,0.1789,typewriter keyboard,0.0494,True
+503,16.7667,computer keyboard,0.286,space bar,0.2002,typewriter keyboard,0.0429,True
+504,16.8,computer keyboard,0.2723,space bar,0.1969,typewriter keyboard,0.0433,True
+505,16.8333,computer keyboard,0.2513,space bar,0.2099,typewriter keyboard,0.0428,True
+506,16.8667,computer keyboard,0.2453,space bar,0.2138,typewriter keyboard,0.0393,True
+507,16.9,computer keyboard,0.2597,space bar,0.2341,typewriter keyboard,0.0405,True
+508,16.9333,computer keyboard,0.2504,space bar,0.2031,typewriter keyboard,0.0377,True
+509,16.9667,computer keyboard,0.2463,space bar,0.207,mouse,0.0371,True
+510,17.0,computer keyboard,0.2583,space bar,0.2018,mouse,0.0398,True
+511,17.0333,computer keyboard,0.2723,space bar,0.205,mouse,0.0423,True
+512,17.0667,computer keyboard,0.2743,space bar,0.1967,mouse,0.044,True
+513,17.1,computer keyboard,0.2858,space bar,0.1911,mouse,0.0428,True
+514,17.1333,computer keyboard,0.2639,space bar,0.1854,mouse,0.0493,True
+515,17.1667,computer keyboard,0.2478,space bar,0.1864,mouse,0.0501,True
+516,17.2,computer keyboard,0.2556,space bar,0.1883,mouse,0.0489,True
+517,17.2333,computer keyboard,0.2484,space bar,0.1761,mouse,0.0527,True
+518,17.2667,computer keyboard,0.2339,space bar,0.178,mouse,0.0437,True
+519,17.3,computer keyboard,0.2251,space bar,0.1885,mouse,0.0433,True
+520,17.3333,computer keyboard,0.2374,space bar,0.2069,mouse,0.0403,True
+521,17.3667,computer keyboard,0.2496,space bar,0.2129,mouse,0.037,True
+522,17.4,computer keyboard,0.2532,space bar,0.1939,mouse,0.0413,True
+523,17.4333,computer keyboard,0.2627,space bar,0.1866,mouse,0.0395,True
+524,17.4667,computer keyboard,0.2516,space bar,0.1618,mouse,0.044,True
+525,17.5,computer keyboard,0.2376,space bar,0.1636,mouse,0.0484,True
+526,17.5333,computer keyboard,0.2345,space bar,0.1662,mouse,0.0476,True
+527,17.5667,computer keyboard,0.2349,space bar,0.18,mouse,0.0435,True
+528,17.6,computer keyboard,0.209,space bar,0.1731,mouse,0.0429,True
+529,17.6333,computer keyboard,0.2144,space bar,0.1846,mouse,0.0428,True
+530,17.6667,computer keyboard,0.2182,space bar,0.1755,mouse,0.0483,True
+531,17.7,computer keyboard,0.22,space bar,0.187,mouse,0.0385,True
+532,17.7333,computer keyboard,0.2255,space bar,0.197,mouse,0.041,True
+533,17.7667,computer keyboard,0.2343,space bar,0.1935,mouse,0.0407,True
+534,17.8,computer keyboard,0.2336,space bar,0.1856,mouse,0.0438,True
+535,17.8333,computer keyboard,0.2357,space bar,0.1889,mouse,0.0432,True
+536,17.8667,computer keyboard,0.2254,space bar,0.1858,mouse,0.0429,True
+537,17.9,computer keyboard,0.221,space bar,0.1826,mouse,0.0435,True
+538,17.9333,computer keyboard,0.2234,space bar,0.1849,mouse,0.0427,True
+539,17.9667,computer keyboard,0.2245,space bar,0.1845,mouse,0.0435,True
+540,18.0,computer keyboard,0.2256,space bar,0.186,mouse,0.0429,True
+541,18.0333,computer keyboard,0.222,space bar,0.1838,mouse,0.0431,True
+542,18.0667,computer keyboard,0.2195,space bar,0.1889,mouse,0.0434,True
+543,18.1,computer keyboard,0.2038,space bar,0.1902,mouse,0.0402,True
+544,18.1333,computer keyboard,0.2154,space bar,0.1747,mouse,0.0432,True
+545,18.1667,computer keyboard,0.2146,space bar,0.1725,mouse,0.0459,True
+546,18.2,computer keyboard,0.2055,space bar,0.1675,mouse,0.0483,True
+547,18.2333,computer keyboard,0.2117,space bar,0.1544,mouse,0.0462,True
+548,18.2667,computer keyboard,0.2286,space bar,0.1799,mouse,0.0445,True
+549,18.3,computer keyboard,0.2534,space bar,0.1435,mouse,0.0493,True
+550,18.3333,computer keyboard,0.2546,space bar,0.1652,mouse,0.0519,True
+551,18.3667,computer keyboard,0.2765,space bar,0.1511,mouse,0.0491,True
+552,18.4,computer keyboard,0.2695,space bar,0.1544,mouse,0.0486,True
+553,18.4333,computer keyboard,0.2406,space bar,0.1589,mouse,0.0474,True
+554,18.4667,computer keyboard,0.2372,space bar,0.1802,mouse,0.0416,True
+555,18.5,computer keyboard,0.2587,space bar,0.1626,mouse,0.061,True
+556,18.5333,computer keyboard,0.2677,space bar,0.1576,mouse,0.0621,True
+557,18.5667,computer keyboard,0.2849,space bar,0.1473,mouse,0.0664,True
+558,18.6,computer keyboard,0.3053,space bar,0.1227,mouse,0.0689,True
+559,18.6333,computer keyboard,0.2971,space bar,0.1388,mouse,0.073,True
+560,18.6667,computer keyboard,0.2823,space bar,0.1529,mouse,0.0619,True
+561,18.7,computer keyboard,0.2675,space bar,0.168,mouse,0.0674,True
+562,18.7333,computer keyboard,0.2708,space bar,0.1647,mouse,0.0657,True
+563,18.7667,computer keyboard,0.2631,space bar,0.1715,mouse,0.0666,True
+564,18.8,computer keyboard,0.2842,space bar,0.161,mouse,0.0735,True
+565,18.8333,computer keyboard,0.2942,space bar,0.1604,mouse,0.0634,True
+566,18.8667,computer keyboard,0.2853,space bar,0.1619,mouse,0.0603,True
+567,18.9,computer keyboard,0.2872,space bar,0.1808,mouse,0.0546,True
+568,18.9333,computer keyboard,0.2998,space bar,0.1851,mouse,0.0555,True
+569,18.9667,computer keyboard,0.3058,space bar,0.1716,mouse,0.0467,True
+570,19.0,computer keyboard,0.308,space bar,0.1646,mouse,0.0472,True
+571,19.0333,computer keyboard,0.2958,space bar,0.1599,mouse,0.0491,True
+572,19.0667,computer keyboard,0.2914,space bar,0.1582,mouse,0.0522,True
+573,19.1,computer keyboard,0.2779,space bar,0.1641,mouse,0.0496,True
+574,19.1333,computer keyboard,0.2789,space bar,0.1563,mouse,0.0498,True
+575,19.1667,computer keyboard,0.2987,space bar,0.1661,mouse,0.049,True
+576,19.2,computer keyboard,0.2973,space bar,0.1509,mouse,0.0497,True
+577,19.2333,computer keyboard,0.3008,space bar,0.1521,mouse,0.0469,True
+578,19.2667,computer keyboard,0.3053,space bar,0.141,mouse,0.0468,True
+579,19.3,computer keyboard,0.3114,space bar,0.147,mouse,0.0462,True
+580,19.3333,computer keyboard,0.3,space bar,0.1427,mouse,0.0489,True
+581,19.3667,computer keyboard,0.2943,space bar,0.1452,mouse,0.0479,True
+582,19.4,computer keyboard,0.2839,space bar,0.1373,mouse,0.0417,True
+583,19.4333,computer keyboard,0.2934,space bar,0.1382,mouse,0.0436,True
+584,19.4667,computer keyboard,0.2996,space bar,0.1344,mouse,0.0518,True

@@ -1,0 +1,8 @@
+odcinek,początek_s,koniec_s,typ,klasy,klasa_docelowa,klatki
+1,0.0,4.0,jeden,computer keyboard,computer keyboard,0–119
+2,4.0,5.5,przejście,"computer keyboard, ballpoint",,120–164
+3,5.5,9.0,jeden,ballpoint,ballpoint,165–269
+4,9.0,11.0,przejście,"ballpoint, mouse",,270–329
+5,11.0,14.5,jeden,mouse,mouse,330–434
+6,14.5,16.0,przejście,"mouse, computer keyboard",,435–479
+7,16.0,19.5,kilka,"computer keyboard, mouse, ballpoint",,480–584

@@ -1,0 +1,9 @@
+model,N,klatki_odczytane,wywolania_modelu,czas_s_mediana,kl_na_s_mediana,kl_na_s_min,kl_na_s_max,aktualizacje_etykiety_na_s,nadąża_za_FPS
+ResNet-50,1,585,585,50.368,11.614,11.5,11.994,30.0,False
+ResNet-50,2,585,293,43.508,13.446,13.411,13.632,15.0,False
+ResNet-50,4,585,147,40.655,14.389,13.301,14.774,7.5,False
+ResNet-50,8,585,74,37.337,15.668,15.513,15.869,3.75,False
+MobileNetV3-Large,1,585,585,49.18,11.895,11.67,11.996,30.0,False
+MobileNetV3-Large,2,585,293,42.35,13.814,13.467,13.844,15.0,False
+MobileNetV3-Large,4,585,147,38.647,15.137,14.903,15.171,7.5,False
+MobileNetV3-Large,8,585,74,37.342,15.666,15.512,15.666,3.75,False

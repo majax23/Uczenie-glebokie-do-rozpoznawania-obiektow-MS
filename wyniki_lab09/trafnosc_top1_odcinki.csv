@@ -1,0 +1,9 @@
+odcinek,przedział,klasa_docelowa,model,trafienia,klatki,top-1 [%]
+1,"[0.0, 4.0) s",computer keyboard,ResNet-50,120,120,100.0
+1,"[0.0, 4.0) s",computer keyboard,MobileNetV3-Large,120,120,100.0
+3,"[5.5, 9.0) s",ballpoint,ResNet-50,105,105,100.0
+3,"[5.5, 9.0) s",ballpoint,MobileNetV3-Large,105,105,100.0
+5,"[11.0, 14.5) s",mouse,ResNet-50,105,105,100.0
+5,"[11.0, 14.5) s",mouse,MobileNetV3-Large,105,105,100.0
+razem,wszystkie 'jeden',—,ResNet-50,330,330,100.0
+razem,wszystkie 'jeden',—,MobileNetV3-Large,330,330,100.0

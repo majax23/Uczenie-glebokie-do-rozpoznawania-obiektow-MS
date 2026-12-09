@@ -1,0 +1,17 @@
+odcinek,klasa,model,N,pierwsza_klatka,czas_s,opóźnienie_vs_N1_ms
+3,ballpoint,ResNet-50,1,150,5.0,0
+3,ballpoint,ResNet-50,2,150,5.0,0
+3,ballpoint,ResNet-50,4,152,5.067,67
+3,ballpoint,ResNet-50,8,152,5.067,67
+3,ballpoint,MobileNetV3-Large,1,152,5.067,0
+3,ballpoint,MobileNetV3-Large,2,152,5.067,0
+3,ballpoint,MobileNetV3-Large,4,152,5.067,0
+3,ballpoint,MobileNetV3-Large,8,152,5.067,0
+5,mouse,ResNet-50,1,307,10.233,0
+5,mouse,ResNet-50,2,308,10.267,33
+5,mouse,ResNet-50,4,308,10.267,33
+5,mouse,ResNet-50,8,328,10.933,700
+5,mouse,MobileNetV3-Large,1,308,10.267,0
+5,mouse,MobileNetV3-Large,2,308,10.267,0
+5,mouse,MobileNetV3-Large,4,308,10.267,0
+5,mouse,MobileNetV3-Large,8,320,10.667,400
