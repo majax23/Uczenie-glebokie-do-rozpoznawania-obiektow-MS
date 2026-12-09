@@ -1,8 +1,11 @@
 # Sprawozdanie laboratoryjne
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów
+
 **Zajęcia nr / temat:** 9 — Klasyfikacja klatek własnego nagrania gotowymi modelami
-**Autor / grupa:** Maja Świniarska / …
+
+**Autor / grupa:** Maja Świniarska GL.04
+
 **Data:** 09.12.2026
 
 ## 1. Cel ćwiczenia
@@ -12,7 +15,8 @@ Klasyfikacja wszystkich klatek własnego nagrania dwoma pretrenowanymi modelami 
 ## 2. Metoda i implementacja
 
 **Narzędzia:** Google Colab, GPU Tesla T4, PyTorch 2.14.1, OpenCV 5.1.0, pandas, matplotlib.
-**Notatnik:** `LAB9_Zadanie_Maja_Swiniarska.ipynb`
+
+**Notatnik:** [LAB9_Zadanie_Maja_Swiniarska.ipynb](https://github.com/majax23/Uczenie-glebokie-do-rozpoznawania-obiektow-MS/blob/main/LAB9_Zadanie_Maja_Swiniarska.ipynb)
 
 **Modele** (bez douczania, wagi `IMAGENET1K_V2`):
 
@@ -82,6 +86,18 @@ writer.write(frame)                   # VideoWriter mp4v, 720×1280, 30 FPS
 - Pewność na klatce 0 (klawiatura): ResNet-50 `computer keyboard` 26,2%, MobileNetV3-Large 49,1%.
 
 ![Oś etykiet N=1](wyniki_lab09/os_czasu_etykiet_N1.png)
+
+**Filmy wynikowe** (720 × 1280, 30 FPS, 585 klatek, etykieta top-1 na każdej klatce):
+- [ResNet-50](wyniki_lab09/film_resnet50_N1_h264.mp4)
+- [MobileNetV3-Large](wyniki_lab09/film_mobilenet_v3_large_N1_h264.mp4)
+
+**Predykcje z pełnego przebiegu** (numer klatki, czas, top-1):
+- [predykcje_resnet50_N1.csv](wyniki_lab09/predykcje_resnet50_N1.csv)
+- [predykcje_mobilenet_v3_large_N1.csv](wyniki_lab09/predykcje_mobilenet_v3_large_N1.csv)
+
+**Przykładowa zmiana ujęcia** (brak pomyłek w odcinkach z jednym przedmiotem, przejście długopis → mysz, klatki 267–333):
+
+![Przejście długopis → mysz](wyniki_lab09/przejscie_dlugopis_mysz.png)
 
 ### 3.2 Odcinek z kilkoma przedmiotami (odc. 7, 105 klatek)
 
@@ -166,11 +182,4 @@ Opóźnienie pierwszej poprawnej etykiety względem N = 1, liczone od początku 
    - kodowanie H.264 sprzętowo albo w osobnym wątku,
    - przetwarzanie klatek w paczkach (batch).
 
----
 
-**Załączone pliki** (`wyniki_lab09.zip`):
-- `statystyki_filmu.csv`, `odcinki_adnotacje.csv`
-- filmy wynikowe: `film_resnet50_N1.mp4`, `film_mobilenet_v3_large_N1.mp4` (+ kopie `_h264`)
-- predykcje z pełnego przebiegu: `predykcje_resnet50_N1.csv`, `predykcje_mobilenet_v3_large_N1.csv`
-- `trafnosc_top1_odcinki.csv`, `os_czasu_etykiet_N1.png`, `os_czasu_etykiet_N.png`
-- `przepustowosc.csv`, `przepustowosc.png`, `reakcja_etykiety_N.csv`
