@@ -89,7 +89,10 @@ writer.write(frame)                   # VideoWriter mp4v, 720×1280, 30 FPS
 
 **Filmy wynikowe** (720 × 1280, 30 FPS, 585 klatek, etykieta top-1 na każdej klatce):
 - [ResNet-50](wyniki_lab09/film_resnet50_N1_h264.mp4)
+https://github.com/user-attachments/assets/33ed817c-4d16-4ffa-a6be-014cc0695a35
+
 - [MobileNetV3-Large](wyniki_lab09/film_mobilenet_v3_large_N1_h264.mp4)
+https://github.com/user-attachments/assets/1b716b49-6d29-4e04-908a-83af566be15d
 
 **Predykcje z pełnego przebiegu** (numer klatki, czas, top-1):
 - [predykcje_resnet50_N1.csv](wyniki_lab09/predykcje_resnet50_N1.csv)
