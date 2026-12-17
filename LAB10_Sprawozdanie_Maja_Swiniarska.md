@@ -1,17 +1,21 @@
 # Sprawozdanie laboratoryjne
 
 **Przedmiot:** Uczenie głębokie do rozpoznawania obiektów  
-**Zajęcia nr / temat:** 10 – Transfer learning: własny rozpoznawacz obiektów  
-**Autor / grupa:** Maja Świniarska / …  
-**Data:** 17.12.2026
+**Zajęcia nr / temat:** 10. Transfer learning: własny rozpoznawacz obiektów  
+**Autor / grupa:** Maja Świniarska GL.04  
+**Data:** 16.12.2026
 
 ## 1. Cel ćwiczenia
 
-Porównanie dwóch strategii transfer learningu w klasyfikacji zdjęć 5 gatunków zwierząt: ekstrakcji cech (zamrożony backbone) i fine-tuningu (trening całej sieci). Zakres rozszerzony: druga architektura, krótki fine-tuning po wytrenowaniu głowicy oraz własna sieć uczona od zera.
+Porównanie dwóch strategii transfer learningu w klasyfikacji zdjęć 5 gatunków zwierząt: ekstrakcji cech (zamrożony backbone) i fine-tuningu (trening całej sieci). 
+
+Zakres rozszerzony: druga architektura, krótki fine-tuning po wytrenowaniu głowicy oraz własna sieć uczona od zera.
 
 ## 2. Metoda i implementacja
 
-**Narzędzia:** PyTorch 2.14.1, torchvision, Google Colab (GPU Tesla T4). Pełny kod: `LAB10_Zadanie_Maja_Swiniarska.ipynb`.
+**Narzędzia:** PyTorch 2.14.1, torchvision, Google Colab (GPU Tesla T4). 
+
+**[Notatnik z kodem](https://github.com/majax23/Uczenie-glebokie-do-rozpoznawania-obiektow-MS/blob/main/LAB10_Zadanie_Maja_Swiniarska.ipynb)**
 
 ### 2.1. Dane
 
@@ -79,7 +83,7 @@ opt = torch.optim.Adam(params, lr=lr)
 | ResNet-18: głowica, potem fine-tuning | 2 565 / 11 179 077 | 2* | 97,87 | 97,83 | 2 / 92 | 17,2 |
 | Własna sieć od zera | 390 181 | 27 | 63,83 | 57,61 | 39 / 92 | 43,1 |
 
-Pogrubiono warianty obowiązkowe. \* Wariant etapowy: epoka 2 dostrajania, parametry podano dla obu etapów, czas to suma 9,4 s (głowica) i 7,8 s (dostrajanie). Jedno zdjęcie testowe to 1,09 p.p. trafności.
+\* Wariant etapowy: epoka 2 dostrajania, parametry podano dla obu etapów, czas to suma 9,4 s (głowica) i 7,8 s (dostrajanie). Jedno zdjęcie testowe to 1,09 p.p. trafności.
 
 ### 3.2. Krzywe uczenia
 
